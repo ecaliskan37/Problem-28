@@ -1,0 +1,2 @@
+
+// ✨ group özelliğini kullanarak butona hover yapıldığında ebeveyn div'in de hafifçe renk değiştirmesini sağlayın.
